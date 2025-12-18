@@ -1,0 +1,139 @@
+.remote-control {
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  position: sticky;
+  top: var(--space-xl);
+}
+
+.remote-header h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.remote-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.remote-btn {
+  width: 100%;
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  transition: all var(--transition-base);
+}
+
+.remote-btn:hover {
+  background: var(--color-surface-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.remote-btn:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-icon {
+  font-size: var(--font-size-xl);
+}
+
+.btn-label {
+  font-size: var(--font-size-sm);
+}
+
+.power-btn {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.power-btn:hover {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+}
+
+.play-pause-btn {
+  background: var(--color-accent-gradient);
+}
+
+.play-pause-btn:hover {
+  opacity: 0.9;
+}
+
+/* D-Pad */
+.dpad {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: var(--space-xs);
+  margin: var(--space-md) 0;
+}
+
+.dpad-btn {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  border: none;
+}
+
+.dpad-btn:hover {
+  background: var(--color-surface-hover);
+  transform: scale(1.05);
+}
+
+.dpad-btn:active {
+  transform: scale(0.95);
+}
+
+.dpad-up {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.dpad-left {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.dpad-ok {
+  grid-column: 2;
+  grid-row: 2;
+  background: var(--color-accent-gradient);
+  font-size: var(--font-size-sm);
+}
+
+.dpad-ok:hover {
+  opacity: 0.9;
+}
+
+.dpad-right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.dpad-down {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+@media (max-width: 1024px) {
+  .remote-control {
+    position: static;
+  }
+}

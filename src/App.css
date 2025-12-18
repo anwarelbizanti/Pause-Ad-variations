@@ -1,0 +1,32 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: var(--space-xl);
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 350px 1fr 280px;
+  gap: var(--space-xl);
+  max-width: 1800px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+@media (max-width: 1400px) {
+  .app-layout {
+    grid-template-columns: 300px 1fr 250px;
+    gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .app {
+    padding: var(--space-lg);
+  }
+}
